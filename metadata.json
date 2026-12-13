@@ -1,0 +1,6 @@
+{
+  "name": "سلام",
+  "description": "یک برنامه ساده و زیبا برای نمایش پیام سلام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
